@@ -12,7 +12,7 @@
 ## Fitur Utama
 
 - **Multi-role:** Siswa, Guru Pembimbing, Instruktur DUDI, dan Admin.
-- **Absensi Berbasis GPS:** Deteksi lokasi otomatis untuk menentukan status WFO (di kantor) atau WFH.
+- **Absensi GPS:** Deteksi lokasi otomatis untuk menentukan status WFO (di kantor) atau WFH.
 - **Laporan Harian:** Siswa wajib mengisi judul, deskripsi, dan foto bukti kegiatan saat absen pulang.
 - **Rekapitulasi & Cetak:** Siswa dapat mencetak rekap absensi per bulan dalam format A4 yang rapi.
 - **Manajemen Anggota:** Admin dapat mengelola seluruh akun, menyetujui pengajuan, dan mengatur DUDI.
