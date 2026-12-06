@@ -358,7 +358,6 @@ export default function DashboardBeranda() {
           return;
         }
 
-        // 1. Update jam pulang di tabel attendances
         const { error: updateAttError } = await supabase
           .from('attendances')
           .update({ jam_pulang: nowIso })
@@ -370,7 +369,6 @@ export default function DashboardBeranda() {
           return;
         }
 
-        // 2. Simpan laporan harian ke tabel reports
         const { error: reportError } = await supabase
           .from('reports')
           .insert({
